@@ -2,9 +2,9 @@
 
 AI-powered real estate investment analyzer that evaluates deals using forecasting, risk scoring, and scenario simulation.
 
-🔗 Live App: https://YOUR-STREAMLIT-LINK
+🔗 Live App: https://assetguard-ai.streamlit.app/
 
-💻 GitHub Repo: https://github.com/YOUR_USERNAME/assetguard-ai
+💻 GitHub Repo: https://github.com/itsayomide/assetguard-ai
 
 🧠 What It Does
 
